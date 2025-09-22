@@ -1,40 +1,64 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+A mini Music Distribution Dashboard built with Next.js.
+This project demonstrates routing, API integration, state management, and UI design using React and Next.js.
 
-## Getting Started
+📌 Objective
 
-First, run the development server:
+The goal is to assess understanding of React and Next.js fundamentals:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Dynamic routing
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+API routes
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+State management with React hooks
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+Responsive UI/UX
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+📖 Features to Implement
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+✅ Login Page (Mock Authentication)
 
-## Learn More
+Simple form (username + password).
 
-To learn more about Next.js, take a look at the following resources:
+Redirects to Dashboard after login (mock validation).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+✅ Dashboard Page
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Displays a list of uploaded tracks in a table format.
 
-## Deploy on Vercel
+Fields: Title, Artist, Release Date, Status.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Data served from Next.js API routes (mock backend).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+✅ Track Upload Page
+
+Form to upload a new track (mock form).
+
+Fields: Title, Artist, Release Date, Genre.
+
+Adds new track to Dashboard list.
+
+✅ Track Details Page
+
+Dynamic route /track/[id].
+
+Fetches and shows track details from the mock API.
+
+✨ Bonus (Optional)
+
+Search / filter on Dashboard.
+
+Theme switcher (light/dark).
+
+localStorage to persist theme/session.
+
+⚙️ Technical Requirements
+
+Next.js (latest stable version)
+
+React functional components & hooks (useState, useEffect)
+
+API routes for mock backend (/api/tracks)
+
+Responsive design (desktop & mobile)
+
+Clean, modular, and well-structured code
